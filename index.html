@@ -1,0 +1,64 @@
+# 🌲 OG Land & Tree Co. — Field Manager
+
+A mobile-first business management app for jobs, clients, invoices, and estimates.
+
+---
+
+## 🚀 Deploy to Railway (Free — access anywhere)
+
+### Step 1 — Create a GitHub repo
+1. Go to github.com → New repository → Name it `og-field-manager` → Create
+2. Upload all these files to it (drag & drop in the GitHub UI)
+
+### Step 2 — Deploy on Railway
+1. Go to **railway.app** → Sign up free with GitHub
+2. Click **New Project** → **Deploy from GitHub repo**
+3. Select your `og-field-manager` repo
+4. Railway auto-detects Node.js and deploys it
+5. Click **Generate Domain** → you get a URL like `og-field-manager.up.railway.app`
+
+### Step 3 — Add to your phone
+1. Open that URL in Safari (iPhone) or Chrome (Android)
+2. iPhone: tap the Share button → **Add to Home Screen**
+3. Android: tap the 3-dot menu → **Add to Home Screen**
+
+Done. OG Field Manager is now on your phone like a real app. ✅
+
+---
+
+## 💻 Run locally (on your laptop)
+
+```bash
+# Install dependencies (only needed once)
+npm install
+
+# Start the app
+npm start
+```
+
+Then open: http://localhost:3000
+
+To access from your phone on the same WiFi:
+- Find your laptop's local IP: run `ipconfig` (Windows) or `ifconfig` (Mac)
+- Open `http://YOUR_IP:3000` on your phone
+
+---
+
+## 📁 Data Storage
+
+All data is saved to `data/db.json` on the server.
+Back this file up regularly — it's your entire database.
+
+On Railway, data persists as long as your project is running.
+For permanent persistence on Railway, add a Volume in the Railway dashboard.
+
+---
+
+## Features
+- ✅ Jobs / Work Orders with photo attachments
+- ✅ Client management with tap-to-call/email
+- ✅ Invoices with line items + print to PDF
+- ✅ Estimates with scope of work + signature line
+- ✅ Dashboard with revenue & outstanding totals
+- ✅ PWA — installable on iPhone & Android
+- ✅ Works on job sites (internet required)
